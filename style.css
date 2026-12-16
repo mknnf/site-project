@@ -1,0 +1,863 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #D7D2C8;
+  color: #302A24;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  padding: 0 20px 0 17px;
+}
+
+/* Шапка сайта с фоном */
+.header {
+  width: 100%;
+  background-color: #EDE8DF;
+  padding-top: 12px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid rgba(48, 42, 36, 0.12);
+}
+
+.header__container {
+  min-height: 127px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding-top: 16px;
+}
+
+/* Лог */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.logo__text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 76px;
+  font-weight: 400;
+  line-height: 1;
+  color: #302A24;
+  letter-spacing: -0.02em;
+}
+
+.logo__dot {
+  width: 38px;
+  height: 38px;
+  background-color: #A34E37;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 10px;
+}
+
+.header__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 190px;
+  padding-top: 25px;
+  flex-grow: 1;
+}
+
+.nav__list {
+  display: flex;
+  align-items: center;
+  gap: 56.67px;
+}
+
+.nav__link {
+  font-family: 'Inter', sans-serif;
+  font-size: 21.67px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #302A24;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.nav__link:hover {
+  color: #A34E37;
+}
+
+.header__hours {
+  font-family: 'Inter', sans-serif;
+  font-size: 15.45px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #A34E37;
+  margin-top: 28px;
+  align-self: flex-end;
+  white-space: nowrap;
+}
+/* Главный экран (Hero) */
+.hero {
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+.hero__container {
+  position: relative;
+  min-height: 760px;
+}
+
+/* Левая колонка */
+.hero__left {
+  position: relative;
+  z-index: 2;
+  width: 622px;
+  padding-top: 10px;
+}
+
+.hero__title {
+  width: 622px;
+  font-family: 'Cormorant Infant', serif;
+  font-style: italic;
+  font-size: 53.82px;
+  font-weight: 400;
+  line-height: 1.21;
+  letter-spacing: 0;
+  color: #000000;
+  margin-bottom: 130px;
+}
+
+.hero__title span {
+  display: block;
+  transform: skewX(11deg);
+  transform-origin: left bottom;
+}
+
+.hero__info {
+  width: 598px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.hero__subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 66px;
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.014em;
+  color: #302A24;
+  margin-bottom: 0;
+}
+
+/* Контакты и график */
+.hero__details {
+  display: flex;
+  align-items: flex-end;
+  gap: 56px;
+  margin-bottom: 0;
+}
+
+.hero__city {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #A34E37;
+  margin-bottom: 11px;
+}
+
+.hero__street {
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #000000;
+  margin-bottom: 6px;
+}
+
+.hero__time {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #302A24;
+}
+
+.hero__phone {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #302A24;
+  transition: color 0.2s ease;
+}
+
+.hero__phone:hover {
+  color: #A34E37;
+}
+
+.hero__note {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #776D61;
+  margin-top: 4px;
+}
+
+/* Кнопка-ссылка Построить маршрут */
+.hero__route {
+  display: inline-flex;
+  align-items: center;
+  gap: 32px;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #302A24;
+  transition: color 0.2s ease;
+}
+
+.hero__route:hover {
+  color: #A34E37;
+}
+
+.hero__arrow {
+  color: #A34E37;
+  font-size: 16px;
+  transition: transform 0.2s ease;
+}
+
+.hero__route:hover .hero__arrow {
+  transform: translate(3px, -3px);
+}
+
+/* Правая колонка с фото */
+.hero__right {
+  position: absolute;
+  left: 655px;
+  top: 0;
+  z-index: 1;
+  width: 744px;
+  height: 710px;
+  overflow: hidden;
+}
+
+.hero__image {
+  display: block;
+  width: 744px;
+  height: 710px;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.about {
+  padding-top: 40px;
+  padding-bottom: 96px;
+}
+
+.about__container {
+  display: flex;
+  align-items: flex-start;
+  padding-left: 40px;
+  gap: 49px;
+}
+
+.about__left {
+  width: 360px;
+  flex-shrink: 0;
+  padding-top: 16px;
+}
+
+.about__image {
+  display: block;
+  width: 360px;
+  height: 332px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.about__caption {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #776D61;
+  margin-top: 16px;
+}
+
+.about__right {
+  width: 767px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.about__label {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #A34E37;
+}
+
+.about__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 66px;
+  font-weight: 400;
+  line-height: 1.03;
+  letter-spacing: -0.014em;
+  color: #302A24;
+}
+
+.about__text {
+  width: 660px;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+  color: #776D61;
+}
+
+.about__signature {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.about__line {
+  display: inline-block;
+  width: 48px;
+  height: 1px;
+  background-color: #A34E37;
+}
+
+.about__team {
+  font-family: 'Cormorant Infant', serif;
+  font-style: italic;
+  font-size: 22px;
+  line-height: 1.2;
+  color: #A34E37;
+}
+
+.menu {
+  padding-top: 40px;
+  padding-bottom: 100px;
+}
+
+.menu__container {
+  padding-left: 40px;
+}
+
+.menu__label {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #A34E37;
+  margin-bottom: 18px;
+}
+
+.menu__header {
+  width: 1280px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 28px;
+}
+
+.menu__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 66px;
+  font-weight: 400;
+  line-height: 1.03;
+  letter-spacing: -0.014em;
+  color: #302A24;
+}
+
+.menu__note {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #776D61;
+  text-align: left;
+  padding-bottom: 6px;
+}
+
+/* Вкладки категорий */
+.menu__tabs {
+  width: 1280px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.menu__tab {
+  height: 42px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 100px;
+  background-color: transparent;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #302A24;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.menu__tab:hover {
+  background-color: rgba(163, 78, 55, 0.12);
+}
+
+.menu__tab--active {
+  background-color: #A34E37;
+  color: #FFFCF6;
+}
+
+.menu__tab--active:hover {
+  background-color: #8f422d;
+}
+
+/* Сетка из 3 карточек блюд с фото */
+.menu__grid {
+  width: 1280px;
+  display: flex;
+  align-items: flex-start;
+  gap: 26px;
+  margin-bottom: 48px;
+}
+
+.menu-card {
+  width: 409.33px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.menu-card__img-wrap {
+  width: 409.33px;
+  height: 318px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.menu-card__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.menu-card:hover .menu-card__img {
+  transform: scale(1.03);
+}
+
+.menu-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu-card__tag {
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #A34E37;
+}
+
+.menu-card__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.menu-card__name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.1;
+  color: #302A24;
+}
+
+.menu-card__price {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #302A24;
+  white-space: nowrap;
+}
+
+.menu-card__desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #776D61;
+}
+
+/* Двухколоночный список блюд */
+.menu-list {
+  width: 1280px;
+  display: flex;
+  align-items: flex-start;
+  gap: 64px;
+  padding-top: 8px;
+}
+
+.menu-list__col {
+  width: 608px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item {
+  width: 608px;
+  height: 105px; /* Фиксированная высота для обеих колонок, чтобы нижние позиции не съезжали */
+  padding: 19px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #D7CCBC;
+}
+
+
+.menu-item:first-child {
+  border-top: 1px solid #D7CCBC;
+}
+
+.menu-item__info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu-item__name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #302A24;
+}
+
+.menu-item__desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #776D61;
+}
+
+.menu-item__price {
+font-family: 'Inter', sans-serif;
+font-size: 15px;
+font-weight: 400;
+color: #302A24;
+white-space: nowrap;
+}
+
+/* =========================================
+   СЕКЦИЯ: АТМОСФЕРА ТЕПЛА
+   ========================================= */
+.atmosphere {
+  padding: 64px 0;
+  color: #302A24;
+}
+
+.atmosphere__container {
+  width: 100%;
+  max-width: 1396px;
+  padding-left: 58px;
+  padding-right: 58px;
+  box-sizing: border-box;
+}
+
+.atmosphere__header {
+  width: 1280px;
+  min-height: 102px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 18px;
+}
+
+.atmosphere__title-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.atmosphere__tag {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #A34E37;
+  margin-bottom: 8px;
+}
+
+.atmosphere__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 64px;
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: #302A24;
+  margin: 0;
+}
+
+.atmosphere__lead {
+  width: 293px;
+  min-height: 78px;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #776D61;
+  margin: 0;
+}
+
+.atmosphere__gallery {
+  width: 1280px;
+  min-height: 483px;
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.atmosphere__card {
+  width: 309px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+}
+
+.atmosphere__card--large {
+  width: 614px;
+}
+
+.atmosphere__img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+.atmosphere__card--large .atmosphere__img {
+  height: 456px;
+}
+
+.atmosphere__caption {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 13px;
+  color: #776D61;
+  margin: 0;
+}
+
+.atmosphere__amenities {
+  width: 1280px;
+  min-height: 49px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 4px;
+  border-top: none;
+}
+
+.amenity-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.amenity-card:first-child {
+  width: 251px;
+}
+
+.amenity-card__icon {
+  flex-shrink: 0;
+  color: #A34E37;
+}
+
+.amenity-card__text {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 15px;
+  color: #302A24;
+  margin: 0;
+}
+
+/* ОТЗЫВЫ */
+.reviews {
+  padding: 64px 0 80px;
+  color: #302A24;
+}
+
+.reviews__container {
+  width: 100%;
+  max-width: 1396px;
+  padding-left: 58px;
+  padding-right: 58px;
+  box-sizing: border-box;
+}
+
+.reviews__header {
+  width: 1280px;
+  min-height: 59px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 32px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid rgba(48, 42, 36, 0.14);
+}
+
+.reviews__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: 54px;
+  line-height: 1.1; 
+  letter-spacing: -0.01em; 
+  color: #302A24;
+  margin: 0;
+}
+
+
+.reviews__rating {
+  min-width: 221px;
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.reviews__score {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 58px; 
+  letter-spacing: 0;
+  font-variant-numeric: lining-nums; 
+  color: #A34E37;
+}
+
+.reviews__rating-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.reviews__stars {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: #A34E37;
+  line-height: 1;
+}
+
+.reviews__count {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  line-height: 13px;
+  color: #776D61;
+  white-space: nowrap;
+}
+
+.reviews__grid {
+  width: 1280px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 75px;
+  padding-bottom: 44px;
+  border-bottom: 1px solid rgba(48, 42, 36, 0.14);
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.review-card__stars {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: #A34E37;
+  margin-bottom: 14px;
+}
+
+.review-card__quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: 27px;
+  line-height: 1.25;
+  letter-spacing: 0;
+  color: #302A24;
+  margin: 0 0 20px;
+}
+
+
+.review-card__author {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.review-card__name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 15px;
+  color: #302A24;
+}
+
+.review-card__meta {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 13px;
+  color: #776D61;
+}
