@@ -32,7 +32,6 @@ ul {
   box-sizing: border-box;
 }
 
-
 /* Шапка сайта с фоном */
 .header {
   width: 100%;
@@ -598,11 +597,7 @@ white-space: nowrap;
 
 .atmosphere__container {
   width: 100%;
-  max-width: 1396px;
   margin: 0 auto; 
-  padding-left: 58px;
-  padding-right: 58px;
-  box-sizing: border-box;
 }
 
 .atmosphere__header {
@@ -736,11 +731,7 @@ white-space: nowrap;
 
 .reviews__container { 
   width: 100%;
-  max-width: 1396px; 
   margin: 0 auto;    
-  padding-left: 58px;
-  padding-right: 58px;
-  box-sizing: border-box;
 }
 
 
