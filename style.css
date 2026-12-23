@@ -32,7 +32,8 @@ ul {
   box-sizing: border-box;
 }
 
-/* Шапка сайта с фоном */
+
+
 .header {
   width: 100%;
   background-color: #EDE8DF;
@@ -44,12 +45,11 @@ ul {
 .header__container {
   min-height: 127px;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: flex-start;
   padding-top: 16px;
 }
 
-/* Лог */
 .logo {
   display: flex;
   align-items: center;
@@ -79,7 +79,9 @@ ul {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  margin-left: 190px;
   padding-top: 25px;
+  flex-grow: 1;
 }
 
 .nav__list {
@@ -588,6 +590,8 @@ white-space: nowrap;
 }
 
 
+
+
 .atmosphere {
   padding: 64px 0;
   color: #302A24;
@@ -595,7 +599,11 @@ white-space: nowrap;
 
 .atmosphere__container {
   width: 100%;
+  max-width: 1396px;
   margin: 0 auto; 
+  padding-left: 58px;
+  padding-right: 58px;
+  box-sizing: border-box;
 }
 
 .atmosphere__header {
@@ -606,6 +614,7 @@ white-space: nowrap;
   align-items: flex-end;
   margin-bottom: 18px;
 }
+
 
 .atmosphere__title-wrap {
   display: flex;
@@ -721,7 +730,9 @@ white-space: nowrap;
   margin: 0;
 }
 
-/* ОТЗЫВЫ */
+
+
+
 .reviews {
   padding: 64px 0 80px;
   color: #302A24;
@@ -729,7 +740,11 @@ white-space: nowrap;
 
 .reviews__container { 
   width: 100%;
+  max-width: 1396px; 
   margin: 0 auto;    
+  padding-left: 58px;
+  padding-right: 58px;
+  box-sizing: border-box;
 }
 
 
