@@ -80,7 +80,6 @@
       </div>
     </section>
 
-    <!-- Второй экран: О нас -->
     <section class="about" id="about">
       <div class="container about__container">
         
@@ -107,7 +106,6 @@
       </div>
     </section>
 
-    <!-- Третий экран: Утреннее меню -->
     <section class="menu" id="menu">
       <div class="container menu__container">
         
@@ -121,7 +119,6 @@
           </p>
         </div>
 
-        <!-- Вкладки категорий меню -->
         <div class="menu__tabs">
           <button type="button" class="menu__tab menu__tab--active" data-category="hits">Хиты утра</button>
           <button type="button" class="menu__tab" data-category="morning">Для начала дня</button>
@@ -130,7 +127,6 @@
           <button type="button" class="menu__tab" data-category="drinks">Напитки</button>
         </div>
 
-        <!-- Сетка из 3 карточек блюд с фото -->
         <div class="menu__grid" id="menuGrid">
           
           <article class="menu-card">
@@ -186,7 +182,6 @@
 
         </div>
 
-        <!-- Двухколоночный текстовый список блюд -->
         <div class="menu-list" id="menuListSection">
           
           <!-- Левая колонка -->
@@ -216,7 +211,6 @@
             </div>
           </div>
 
-          <!-- Правая колонка -->
           <div class="menu-list__col" id="menuRight">
             <div class="menu-item">
               <div class="menu-item__info">
@@ -425,13 +419,13 @@
           ]
         }
       };
-            // 2. Элементы DOM
+
       const tabs = document.querySelectorAll('.menu__tab');
       const menuGrid = document.getElementById('menuGrid');
       const menuLeft = document.getElementById('menuLeft');
       const menuRight = document.getElementById('menuRight');
 
-      // 3. Шаблоны рендера
+
       const createCardHTML = (item) => `
         <article class="menu-card">
           <div class="menu-card__img-wrap">
@@ -458,7 +452,6 @@
         </div>
       `;
 
-      // 4. Функция переключения категории с плавной анимацией
       function renderCategory(categoryKey) {
         const data = MENU_DATA[categoryKey];
         if (!data || !menuGrid || !menuLeft || !menuRight) return;
@@ -483,7 +476,6 @@
         }, 200);
       }
 
-      // 5. Обработчики кликов по вкладкам меню
       tabs.forEach((tab) => {
         tab.addEventListener('click', () => {
           if (tab.classList.contains('menu__tab--active')) return;
@@ -496,7 +488,6 @@
         });
       });
 
-      // 6. Плавный скролл по якорным ссылкам
       document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
         anchor.addEventListener('click', (e) => {
           const targetId = anchor.getAttribute('href');
@@ -514,7 +505,6 @@
 </body>
 </html>
 
-    <!-- СЕКЦИЯ: АТМОСФЕРА ТЕПЛА -->
     <section class="atmosphere" id="atmosphere">
       <div class="atmosphere__container">
         <!-- 1. Шапка секции: 1280 x 102 -->
@@ -528,7 +518,6 @@
           </p>
         </div>
 
-        <!-- 2. Галерея "Жизнь кафе": 1280 x 483 (614px + 309px + 309px, gap 24px) -->
         <div class="atmosphere__gallery">
           <figure class="atmosphere__card atmosphere__card--large">
             <img src="Светлый зал кафе.png" alt="Интерьер кафе" class="atmosphere__img">
@@ -552,7 +541,6 @@
           </figure>
         </div>
 
-        <!-- 3. Блок "Удобства": W 1280, H 49, Gap Auto, Padding-top 4 -->
         <div class="atmosphere__amenities">
           <div class="amenity-card">
             <svg class="amenity-card__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -585,14 +573,11 @@
       </div>
     </section>
 
-    <!-- СЕКЦИЯ: ОТЗЫВЫ -->
     <section class="reviews" id="reviews">
       <div class="reviews__container">
-        <!-- Шапка: 1280 x 59 -->
         <div class="reviews__header">
           <h2 class="reviews__title">Самое тёплое — ваши слова.</h2>
 
-          <!-- Блок рейтинга: 221 x 58, Gap 16 -->
           <div class="reviews__rating">
             <span class="reviews__score">4,9</span>
             <div class="reviews__rating-info">
@@ -602,7 +587,6 @@
           </div>
         </div>
 
-        <!-- 3 колонки отзывов -->
         <div class="reviews__grid">
           <article class="review-card">
             <div class="review-card__stars">★★★★★</div>
