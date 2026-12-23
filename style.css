@@ -113,7 +113,7 @@ ul {
   align-self: flex-end;
   white-space: nowrap;
 }
-/* Главный экран (Hero) */
+
 .hero {
   padding-top: 40px;
   padding-bottom: 80px;
@@ -124,7 +124,6 @@ ul {
   min-height: 760px;
 }
 
-/* Левая колонка */
 .hero__left {
   position: relative;
   z-index: 2;
@@ -167,7 +166,6 @@ ul {
   margin-bottom: 0;
 }
 
-/* Контакты и график */
 .hero__details {
   display: flex;
   align-items: flex-end;
@@ -227,7 +225,6 @@ ul {
   margin-top: 4px;
 }
 
-/* Кнопка-ссылка Построить маршрут */
 .hero__route {
   display: inline-flex;
   align-items: center;
@@ -253,7 +250,6 @@ ul {
   transform: translate(3px, -3px);
 }
 
-/* Правая колонка с фото */
 .hero__right {
   position: absolute;
   left: 655px;
@@ -413,7 +409,6 @@ ul {
   padding-bottom: 6px;
 }
 
-/* Вкладки категорий */
 .menu__tabs {
   width: 1280px;
   height: 42px;
@@ -450,7 +445,6 @@ ul {
   background-color: #8f422d;
 }
 
-/* Сетка из 3 карточек блюд с фото */
 .menu__grid {
   width: 1280px;
   display: flex;
@@ -531,7 +525,6 @@ ul {
   color: #776D61;
 }
 
-/* Двухколоночный список блюд */
 .menu-list {
   width: 1280px;
   display: flex;
@@ -549,7 +542,7 @@ ul {
 
 .menu-item {
   width: 608px;
-  height: 105px; /* Фиксированная высота для обеих колонок, чтобы нижние позиции не съезжали */
+  height: 105px; 
   padding: 19px 0;
   display: flex;
   justify-content: space-between;
@@ -593,9 +586,7 @@ color: #302A24;
 white-space: nowrap;
 }
 
-/* =========================================
-   СЕКЦИЯ: АТМОСФЕРА ТЕПЛА
-   ========================================= */
+
 .atmosphere {
   padding: 64px 0;
   color: #302A24;
