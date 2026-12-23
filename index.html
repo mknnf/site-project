@@ -36,7 +36,6 @@
   </header>
 
   <main>
-    <!-- Первый экран (Hero) -->
     <section class="hero">
       <div class="container hero__container">
         
@@ -187,7 +186,6 @@
 
         <div class="menu-list" id="menuListSection">
           
-          <!-- Левая колонка -->
           <div class="menu-list__col" id="menuLeft">
             <div class="menu-item">
               <div class="menu-item__info">
@@ -248,7 +246,6 @@
 
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      // 1. База данных меню по категориям
       const MENU_DATA = {
         hits: {
           cards: [
@@ -422,12 +419,10 @@
           ]
         }
       };
-
       const tabs = document.querySelectorAll('.menu__tab');
       const menuGrid = document.getElementById('menuGrid');
       const menuLeft = document.getElementById('menuLeft');
       const menuRight = document.getElementById('menuRight');
-
 
       const createCardHTML = (item) => `
         <article class="menu-card">
@@ -510,7 +505,6 @@
 
     <section class="atmosphere" id="atmosphere">
       <div class="atmosphere__container">
-        <!-- 1. Шапка секции: 1280 x 102 -->
         <div class="atmosphere__header">
           <div class="atmosphere__title-wrap">
             <span class="atmosphere__tag">АТМОСФЕРА ТЕПЛА</span>
